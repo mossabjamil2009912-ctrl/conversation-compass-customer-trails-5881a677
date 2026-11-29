@@ -1,0 +1,10 @@
+[
+ {"capability":"code","source":"github","outcome":"copied","status":"done","next_action":null},
+ {"capability":"schema","source":"data/backup/_schema.json","outcome":"migrate","status":"done","next_action":null},
+ {"capability":"records","source":"data/backup/*.json","outcome":"migrate","status":"verified","next_action":null},
+ {"capability":"storage files","source":"data/storage","outcome":"uploaded 168 files","status":"done","next_action":null},
+ {"capability":"auth","source":"shared dashboard password","outcome":"no user accounts","status":"n/a","next_action":null},
+ {"capability":"secrets","source":"DASHBOARD_PASSWORD, QUOTE_USER_PASSWORD, BOT_INGEST_SECRET, FLOW_PIN","outcome":"requested","status":"pending","next_action":"user fills secret form"},
+ {"capability":"github backup schedule","source":"/api/public/jobs/github-backup","outcome":"preserve","status":"pending","next_action":"GitHub connector + schedules after publish"},
+ {"capability":"n8n bot","source":"n8n/*.json","outcome":"preserve","status":"pending","next_action":"user points bot to new published URL"}
+]
