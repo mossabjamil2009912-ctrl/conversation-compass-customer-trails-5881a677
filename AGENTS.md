@@ -69,3 +69,4 @@ use the editor.
 - Keep accessory scaling in auto-rules and its bot port for parity.
 
 - User-mode quote = bot-order wizard (`uQuote`/`uBat`/`uBack` in QuoteBuilder).
+- User-mode wizard asks day/night right after the value for every path (bot `dnStart` order: value → day/night → voltage → inverter → battery) — keep `dnLate` off so app and bot never differ.
